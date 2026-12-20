@@ -487,11 +487,15 @@ def build():
         bx += bw + 16
 
     # about
-    P.append(flicker_in(text(X, 262, "ABOUT //", 11, ICE), 5.6))
+    P.append(flicker_in(text(X, 262, "ABOUT //", 14, ICE), 5.6))
     t = 5.9
+
     for k, line in enumerate(ABOUT):
-        dur = 0.045 * len(line)
-        P.append(typed(X, 286 + k * 19, line, 12, t, dur, FG, keep_cursor=(k == len(ABOUT) - 1)))
+        dur = 0.035 * len(line)
+        P.append(typed(
+            X, 290 + k * 19, line, 14, t, dur, FG,
+            keep_cursor=(k == len(ABOUT) - 1)
+        ))
         t += dur + 0.2
 
     # ticker
