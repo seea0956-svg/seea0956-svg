@@ -23,21 +23,17 @@ LINKS = [("RESUME", "file:///Users/siya/Downloads/Naiya_Resume-3.pdf"),
          ("LINKEDIN", "https://www.linkedin.com/in/naiya-52503a33a/"),
          ("EMAIL", "mailto:seea0956@gmail.com")]
 
-ABOUT = ["""## Hey, I'm Siya! ♡
-
-I'm a second-year Computer Science student specializing in Data Science, curious about how technology works and excited about what I can build with it.
-
-I enjoy exploring the intersection of software development, data and AI turning ideas into practical projects, learning by experimenting, and getting better with every line of code.
-
-Currently, I'm focused on:
-- Building a stronger foundation in Data Structures and Algorithms.
-- Exploring Python, Data Science and AI/ML.
-- Developing projects that solve real-world problems.
-- Exploring open-source development and contributing to the community.
-
-I believe in staying curious, building consistently and learning by doing.
-
-*Still learning. Always building. ♡*."""]
+ABOUT = [
+    "Hey, I'm Siya! ♡",
+    "I'm a second-year Computer Science student",
+    "specializing in Data Science.",
+    "I enjoy exploring software development,",
+    "data and AI, turning ideas into practical",
+    "projects and learning by experimenting.",
+    "Currently exploring Python, DSA, AI/ML",
+    "and open-source development.",
+    "Still learning. Always building. ♡",
+]
 
 W, H = 900, 496
 FG, DIM, BG = "#f2f2f2", "#8c8c8c", "#0a0a0a"
