@@ -13,7 +13,7 @@ from xml.sax.saxutils import escape
 # ───────────────────────── CONFIG (edit me) ─────────────────────────
 USER = "seea0956-svg"
 NAME = "NAIYA"
-TAGLINE = "a girl who codes"
+TAGLINE = "the girl who codes"
 CAPTION = "[ FIG.01 // A GIRL WHO CODES ]"
 OUT = os.getenv("OUT", "profile.svg")
 
@@ -24,7 +24,7 @@ LINKS = [("RESUME", "file:///Users/siya/Downloads/Naiya_Resume-3.pdf"),
          ("EMAIL", "mailto:seea0956@gmail.com")]
 
 ABOUT = [
-    "Hey, I'm Siya! ♡",
+    "Hey, I'm Naiya! ♡",
     "I'm a second-year Computer Science student",
     "specializing in Data Science.",
     "I enjoy exploring software development,",
